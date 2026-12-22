@@ -1,8 +1,8 @@
 import os
 
-# Joke: the gift tag is not from a giver at all — it's a distress note
-# from the reindeer, turning a normal present into a chimney rescue.
-LINE = "To: Whoever finds this. From: The reindeer. Santa's stuck in the chimney again. Bring butter."
+# Joke: the tag is a plea from inside the gift itself — the snow globe's
+# tiny residents experience every festive shake as an earthquake.
+LINE = "To: Whoever shakes this. From: The snow globe people. Christmas is earthquake season here. We have tiny families."
 
 
 def main():
